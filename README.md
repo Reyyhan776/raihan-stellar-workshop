@@ -1,118 +1,93 @@
-# Stellar Notes DApp
+# Stellar Memo DApp
 
-**Stellar Notes DApp** - Blockchain-Based Decentralized Note-Taking System
+**Stellar Memo DApp** - Blockchain-Based Decentralized Memo System
 
 ## Project Description
 
-Stellar Notes DApp is a decentralized smart contract solution built on the Stellar blockchain using Soroban SDK. It provides a secure, immutable platform for managing personal notes directly on the blockchain. The contract ensures that your data is stored transparently and is only manageable through predefined smart contract functions, eliminating reliance on centralized database providers.
+Stellar Memo DApp is a decentralized smart contract solution built on the Stellar blockchain using the Soroban SDK. It provides a secure, immutable platform for managing personal memos directly on the blockchain. The contract ensures that your data is stored transparently and is only manageable through predefined smart contract functions, eliminating reliance on centralized database providers.
 
-The system allows users to create, view, and delete notes, leveraging the efficiency and security of the Stellar network. Each note is uniquely identified and stored within the contract's instance storage, ensuring data persistence and reliability.
+The system allows users to create, view, and delete memos, leveraging the efficiency and security of the Stellar network. Each memo is uniquely identified and stored within the contract's instance storage, ensuring data persistence and reliability.
 
 ## Project Vision
 
 Our vision is to revolutionize personal productivity in the digital age by:
 
-- **Decentralizing Data**: Moving note-taking from centralized servers to a global, distributed blockchain
-- **Ensuring Ownership**: Empowering users to have complete control and ownership over their digital thoughts and information
-- **Guaranteeing Immutability**: Providing a permanent, tamper-proof record of notes that cannot be altered or deleted by third parties
-- **Enhancing Privacy**: Leveraging blockchain security to protect personal information from unauthorized access
-- **Building Trustless Systems**: Creating a platform where data integrity is guaranteed by code, not by company promises
-
-We envision a future where digital information is truly personal and sovereign, empowering individuals with complete autonomy over their digital assets.
+- **Decentralizing Data**: Moving memo-taking from centralized servers to a global, distributed blockchain.
+- **Ensuring Ownership**: Empowering users to have complete control and ownership over their digital thoughts and information.
+- **Guaranteeing Immutability**: Providing a permanent, tamper-proof record of memos that cannot be altered or deleted by third parties.
+- **Enhancing Privacy**: Leveraging blockchain security to protect personal information from unauthorized access.
+- **Building Trustless Systems**: Creating a platform where data integrity is guaranteed by code, not by company promises.
 
 ## Key Features
 
-### 1. **Simple Note Creation**
+### 1. **Simple Memo Creation**
 
-- Create notes with just one function call
-- Specify title and content for each note
-- Automated ID generation for unique identification
-- Persistent storage on the Stellar blockchain
+- Create memos with a single function call using `buat_memo`.
+- Specify **Subjek** (Subject) and **Isi** (Content) for each entry.
+- Automated ID generation using **Ledger Timestamps** for unique identification.
+- Persistent storage on the Stellar blockchain instance.
 
 ### 2. **Efficient Data Retrieval**
 
-- Fetch all stored notes in a single call
-- Structured data representation for easy frontend integration
-- Quick access to your entire note collection
-- Real-time synchronization with the blockchain state
+- Fetch all stored memos in a single call using `ambil_semua`.
+- Structured data representation (ID, Subjek, Isi) for seamless frontend integration.
+- Quick access to your entire memo collection directly from the ledger.
+- Real-time synchronization with the current blockchain state.
 
 ### 3. **Secure Deletion**
 
-- Remove specific notes using their unique IDs
-- Permanent removal from the contract storage
-- Clean and efficient storage management
-- Immediate update of the note list after deletion
+- Remove specific memos using their unique IDs via `hapus_memo`.
+- Permanent removal from the contract's instance storage to optimize space.
+- Immediate update of the memo list state after successful deletion.
 
 ### 4. **Transparency and Security**
 
-- View all note activities on the blockchain
-- Blockchain-based verification of all storage actions
-- Immutable records of note creation and deletion
-- Protected against unauthorized modifications
+- View all memo activities and storage actions on the Stellar network.
+- Blockchain-based verification ensures data remains tamper-proof.
+- Immutable records of memo lifecycle (creation to deletion).
+- Protected against unauthorized modifications by centralized entities.
 
 ### 5. **Stellar Network Integration**
 
-- Leverages the high speed and low cost of Stellar
-- Built using the modern Soroban Smart Contract SDK
-- Scalable architecture for growing note collections
-- Interoperable with other Stellar-based services
+- Leverages the high speed and near-zero cost of the Stellar network.
+- Built using the modern **Soroban Smart Contract SDK** and **Rust**.
+- Scalable architecture designed for growing digital memo collections.
 
 ## Contract Details
 
-- Contract Address: CBLU4IUASQ4WUMOXBFLZRSBBLILGOH33GS4LUPKFBCCCMJCDQNMF7G2M
-  ![alt text](screenshot.png)
+- **Contract ID**: `CBLU4IUASQ4WUMOXBFLZRSBBLILGOH33GS4LUPKFBCCCMJCDQNMF7G2M`
+- **Network**: Stellar Testnet
+
+![alt text](screenshot.png)
 
 ## Future Scope
 
 ### Short-Term Enhancements
-
-1. **Note Encryption**: Support for end-to-end encryption of note content for enhanced privacy
-2. **Category Management**: Add tags and categories to organize notes efficiently
-3. **Rich Text Support**: Extend support beyond plain text to include Markdown and formatted content
-4. **Search Functionality**: Implement advanced search filters for large note collections
-
-### Medium-Term Development
-
-5. **Collaborative Notes**: Implement multi-signature requirements for shared or collaborative note-taking
-   - Shared access for multiple addresses
-   - Permission-based editing and viewing
-   - Version history tracking
-6. **Notification System**: Off-chain bridge to alert users of new updates or shared notes
-7. **Asset Attachment**: Capability to attach digital assets or tokens to specific notes
-8. **Inter-Contract Integration**: Allow other smart contracts to interact with and store data in the notes contract
+1. **Memo Encryption**: Support for end-to-end encryption of content for enhanced privacy.
+2. **Category Management**: Add tags and categories to organize memos efficiently.
+3. **Rich Text Support**: Support for Markdown and formatted content.
 
 ### Long-Term Vision
-
-9. **Cross-Chain Synchronization**: Extend note storage to multiple blockchain networks
-10. **Decentralized UI Hosting**: Host the frontend on IPFS or similar decentralized platforms
-11. **AI-Powered Summarization**: Optional integration with AI to help users summarize their notes
-12. **Privacy Layers**: Implement zero-knowledge proofs for completely private note content
-13. **DAO Governance**: Community-driven protocol improvements and feature prioritization
-14. **Identity Management**: Integration with decentralized identity (DID) systems for user management
-
-### Enterprise Features
-
-15. **Corporate Documentation**: Adapt the system for secure corporate record-keeping
-16. **Immutable Logging**: Create time-locked logs for audit purposes
-17. **Automated Reporting**: Automatic note triggers for periodic reporting
-18. **Multi-Language Support**: Expand accessibility with internationalization
+4. **Collaborative Memos**: Multi-signature requirements for shared or collaborative access.
+5. **Cross-Chain Synchronization**: Extend memo storage capabilities to multiple blockchain networks.
+6. **Decentralized UI Hosting**: Host the frontend on IPFS for a fully censorship-resistant experience.
 
 ---
 
 ## Technical Requirements
 
-- Soroban SDK
-- Rust programming language
-- Stellar blockchain network
+- **Soroban SDK** (Latest Version)
+- **Rust Programming Language** (Edition 2021)
+- **Stellar CLI** (for Deployment and Interaction)
 
 ## Getting Started
 
-Deploy the smart contract to Stellar's Soroban network and interact with it using the three main functions:
+Deploy the smart contract to Stellar's Testnet and interact with it using the three main functions:
 
-- `create_note()` - Create a new note with a title and content
-- `get_notes()` - Retrieve all stored notes from the contract
-- `delete_note()` - Remove a specific note by its ID
+- `buat_memo(subjek: String, isi: String)` - Create a new memo.
+- `ambil_semua()` - Retrieve all stored memos from the contract.
+- `hapus_memo(id_target: u64)` - Remove a specific memo by its unique ID.
 
 ---
 
-**Stellar Notes DApp** - Securing Your Thoughts on the Blockchain
+**Stellar Memo DApp** - Securing Your Thoughts on the Blockchain
